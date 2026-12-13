@@ -1,0 +1,12 @@
+[project]
+name = "zero-to-hero"
+version = "0.1.0"
+description = "Notebooks for Karpathy's Neural Networks: Zero to Hero"
+requires-python = ">=3.12"
+dependencies = [
+    "graphviz>=0.21",
+    "jupyterlab>=4.6.7",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+]
